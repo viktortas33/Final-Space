@@ -1,0 +1,77 @@
+* {
+    padding: 0;
+    margin: 0;
+    color: #C5C6C7 !important;
+}
+
+body {
+    background-color: #1F2833;
+}
+
+header, footer {
+    background-color: #1F2833;
+    margin: 0;
+}
+
+h1 {
+    color: #00FF87 !important;
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    background-color: #0B0C10;
+    padding: 20px 0;
+}
+
+h5 {
+    color: #6C63FF !important;
+}
+
+span {
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    border-radius: var(--bs-border-radius) 0 0 var(--bs-border-radius);
+    color: #6C63FF !important;
+}
+
+.card {
+    background-color: #1F2833;
+    border: 1px solid #2EE9E2;
+}
+
+.progress-bar {
+    background-color: #2EE9E2;
+    color: #6C63FF !important;
+    transition: width 0.5s ease;
+}
+
+.progress {
+    height: 30px;
+    border-radius: 0 var(--bs-border-radius) var(--bs-border-radius) 0;
+}
+
+/* botones editados */
+
+.btn-primary {
+    background-color: #6C63FF;
+    border-color: #6C63FF;
+}
+
+.btn-primary:hover {
+    background-color: #FF00C8;
+    border-color: #FF00C8;
+}
+
+.galeria {
+    padding: 0 6em;
+}
+
+.secondary {
+    background-color: #1F2833;
+}
+
+.wiwi img {
+    border-radius: 20px;
+}
